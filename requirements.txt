@@ -1,0 +1,7 @@
+pandas==2.2.3
+numpy==1.27.4
+backtrader==1.9.76.123
+requests==2.31.0
+python-dotenv==1.0.0
+alpha_vantage==2.3.1
+ta==0.12.0
